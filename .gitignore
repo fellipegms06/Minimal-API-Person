@@ -1,0 +1,20 @@
+# Pasta do Visual Studio
+.vs/
+
+# Pastas de compilação
+bin/
+obj/
+
+# Arquivos de usuário do Visual Studio
+*.user
+*.suo
+
+# Logs
+*.log
+
+# Cache
+*.cache
+
+# Banco de dados local
+*.dbmdl
+*.jfm
